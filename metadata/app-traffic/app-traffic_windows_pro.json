@@ -1,0 +1,14 @@
+{
+  "version": "0.1.1",
+  "build_code": "a1c7e19",
+  "full_version": "v0.1.1-windows",
+  "platform": "windows-x64",
+  "changelog": "Publish from manual runs on any branch with the \"publicar\" input\n\nManual runs (default on) now increment version.json, commit it to the\nbranch that was run and publish, like the Android workflow. Pushes to main\nkeep doing so; pull requests and manual runs without \"publicar\" only build\nand test. Also use Assert.Single with a predicate (xUnit2031).\n\n\n\n---\nSHA-256 del instalador: `0c08eb8fa160552cdba7c19d5d4e23f968848409f646d36fdae3556af909a763`",
+  "release_url": "https://github.com/Softnet-Releases/App_Traffic/releases/download/v0.1.1-windows/AppTraffic-Setup-0.1.1-x64.exe",
+  "all_releases_url": "https://github.com/Softnet-Releases/App_Traffic/releases",
+  "sha256": "0c08eb8fa160552cdba7c19d5d4e23f968848409f646d36fdae3556af909a763",
+  "size": 81910202,
+  "date": "2026-12-04",
+  "required": false,
+  "min_version": "0.0.0"
+}
