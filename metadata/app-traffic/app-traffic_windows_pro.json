@@ -1,14 +1,14 @@
 {
-  "version": "0.1.2",
-  "build_code": "e8604a5",
-  "full_version": "v0.1.2-windows",
+  "version": "0.1.4",
+  "build_code": "cb78980",
+  "full_version": "v0.1.4-windows",
   "platform": "windows-x64",
-  "changelog": "Fix unreadable UI text, add app icon and start a stopped service from the window\n\n- Drop the implicit TextBlock style that painted white text inside the light\n  Windows 11 templates of tabs, combo boxes, buttons and tooltips; windows now\n  set Foreground and the controls get dark templates.\n- Add AppTraffic.ico for the executable, windows, tray and installer.\n- When the service is stopped (after \"Recuperar la red\") show that state and\n  let \"Reanudar\" start it instead of asking to reinstall.\n\n\n\n---\nSHA-256 del instalador: `559f93ee7dabd29698a0832a4e2818bcbca39bfd13a798cf9aa51211adfa32ec`",
-  "release_url": "https://github.com/Softnet-Releases/App_Traffic/releases/download/v0.1.2-windows/AppTraffic-Setup-0.1.2-x64.exe",
+  "changelog": "Remove the unused Danger brush that clashed with the Danger button style key\n\n\n\n---\nSHA-256 del instalador: `b0c37638825ac2530c5123111573a84c4b119135603310772072d7a9241915b7`",
+  "release_url": "https://github.com/Softnet-Releases/App_Traffic/releases/download/v0.1.4-windows/AppTraffic-Setup-0.1.4-x64.exe",
   "all_releases_url": "https://github.com/Softnet-Releases/App_Traffic/releases",
-  "sha256": "559f93ee7dabd29698a0832a4e2818bcbca39bfd13a798cf9aa51211adfa32ec",
-  "size": 81953042,
-  "date": "2026-12-04",
+  "sha256": "b0c37638825ac2530c5123111573a84c4b119135603310772072d7a9241915b7",
+  "size": 81952113,
+  "date": "2026-12-05",
   "required": false,
   "min_version": "0.0.0"
 }
