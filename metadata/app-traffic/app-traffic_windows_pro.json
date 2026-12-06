@@ -1,14 +1,14 @@
 {
-  "version": "0.1.18",
-  "build_code": "57f9574",
-  "full_version": "v0.1.18-windows",
+  "version": "0.1.19",
+  "build_code": "68a1efe",
+  "full_version": "v0.1.19-windows",
   "platform": "windows-x64",
-  "changelog": "Pick a free port for the OpenVPN test server\n\nThe fixed 50231 was sometimes in the runner's excluded port range and\nthe server failed to bind, failing the package job.\n\n\n\n---\nSHA-256 del instalador: `91afb783dbc272ee32334e8fe07891cf751223f002b98174c650f9008184d53b`",
-  "release_url": "https://github.com/Softnet-Releases/App_Traffic/releases/download/v0.1.18-windows/AppTraffic-Setup-0.1.18-x64.exe",
+  "changelog": "Free imported VPNs on delete, adopt official WireGuard tunnels, pick watched exits\n\n- Deleting a profile that import made the default or whole-computer VPN\n  no longer fails: the default passes to another profile and the\n  computer goes back to Windows' connection; only rules that chose it\n  by hand block it, and they are named.\n- \"Importar a App Traffic\" also copies tunnels of the official WireGuard\n  (its .conf.dpapi, readable by the service's SYSTEM account).\n- Internet tab: a \"Vigilar\" box per exit; unticked exits stay listed but\n  are not probed. Steady order: the computer, then by name.\n- Tray icon: soft two-beat brightness pulse with Internet, same size.\n\n\n\n---\nSHA-256 del instalador: `6bb0c3bffe7f05a0a1c25248c6f93ca7e05cc1d9e49064d917af83ad0dbca366`",
+  "release_url": "https://github.com/Softnet-Releases/App_Traffic/releases/download/v0.1.19-windows/AppTraffic-Setup-0.1.19-x64.exe",
   "all_releases_url": "https://github.com/Softnet-Releases/App_Traffic/releases",
-  "sha256": "91afb783dbc272ee32334e8fe07891cf751223f002b98174c650f9008184d53b",
-  "size": 82114851,
-  "date": "2026-12-05",
+  "sha256": "6bb0c3bffe7f05a0a1c25248c6f93ca7e05cc1d9e49064d917af83ad0dbca366",
+  "size": 82130256,
+  "date": "2026-12-06",
   "required": false,
   "min_version": "0.0.0"
 }
