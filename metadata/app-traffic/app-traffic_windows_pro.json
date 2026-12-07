@@ -1,14 +1,14 @@
 {
-  "version": "0.1.28",
-  "build_code": "6ae3c8f",
-  "full_version": "v0.1.28-windows",
+  "version": "0.1.29",
+  "build_code": "745061b",
+  "full_version": "v0.1.29-windows",
   "platform": "windows-x64",
-  "changelog": "Record the 0.1.28 branch build\n\n\n\n---\nSHA-256 del instalador: `6ce90b456264576804d579da59ad611332942ef8d79131707a6820fb98b7a0ea`",
-  "release_url": "https://github.com/Softnet-Releases/App_Traffic/releases/download/v0.1.28-windows/AppTraffic-Setup-0.1.28-x64.exe",
+  "changelog": "Release the OpenVPN startup fix\n\nCorrige un bloqueo intermitente al iniciar OpenVPN. Estabiliza la conexión por Ethernet con WireGuard activo y el estado del perfil al desconectarlo después de un error.\n\n\n\n---\nSHA-256 del instalador: `155be3a3454b0dabf54464add23e2aa9cdbea98e2136b90b63ad8c6d3b658927`",
+  "release_url": "https://github.com/Softnet-Releases/App_Traffic/releases/download/v0.1.29-windows/AppTraffic-Setup-0.1.29-x64.exe",
   "all_releases_url": "https://github.com/Softnet-Releases/App_Traffic/releases",
-  "sha256": "6ce90b456264576804d579da59ad611332942ef8d79131707a6820fb98b7a0ea",
-  "size": 57393908,
-  "date": "2026-12-06",
+  "sha256": "155be3a3454b0dabf54464add23e2aa9cdbea98e2136b90b63ad8c6d3b658927",
+  "size": 57396839,
+  "date": "2026-12-07",
   "required": false,
   "min_version": "0.0.0"
 }
