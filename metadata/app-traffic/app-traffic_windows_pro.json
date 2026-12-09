@@ -1,14 +1,14 @@
 {
-  "version": "0.1.44",
-  "build_code": "cffb1ea",
-  "full_version": "v0.1.44",
+  "version": "0.1.45",
+  "build_code": "2b63352",
+  "full_version": "v0.1.45",
   "platform": "windows-x64",
-  "changelog": "Merge feature/hosts: Hosts tab, names that point to an IP in Windows' hosts file\n\n\n\n---\nSHA-256 del instalador: `b362d5eb86a79127b7a972d9f492ac758b843885a182ae29773a4f2926b8040d`",
-  "release_url": "https://github.com/Softnet-Releases/App_Traffic/releases/download/v0.1.44-windows/AppTraffic-Setup-0.1.44-x64.exe",
+  "changelog": "CI: prueba_vpn input to skip the real VPN test when the machine is at fault\n\n\n\n---\nSHA-256 del instalador: `5e07ead2089d73b29b58c3e1b1ca88f796f0798caacd4ca6c48d4c5796171a7f`",
+  "release_url": "https://github.com/Softnet-Releases/App_Traffic/releases/download/v0.1.45-windows/AppTraffic-Setup-0.1.45-x64.exe",
   "all_releases_url": "https://github.com/Softnet-Releases/App_Traffic/releases",
-  "sha256": "b362d5eb86a79127b7a972d9f492ac758b843885a182ae29773a4f2926b8040d",
-  "size": 57530381,
-  "date": "2026-12-08",
+  "sha256": "5e07ead2089d73b29b58c3e1b1ca88f796f0798caacd4ca6c48d4c5796171a7f",
+  "size": 57523046,
+  "date": "2026-12-09",
   "required": false,
   "min_version": "0.0.0"
 }
