@@ -1,14 +1,14 @@
 {
-  "version": "0.1.45",
-  "build_code": "2b63352",
-  "full_version": "v0.1.45",
+  "version": "0.1.46",
+  "build_code": "eb8ded1",
+  "full_version": "v0.1.46",
   "platform": "windows-x64",
-  "changelog": "CI: prueba_vpn input to skip the real VPN test when the machine is at fault\n\n\n\n---\nSHA-256 del instalador: `5e07ead2089d73b29b58c3e1b1ca88f796f0798caacd4ca6c48d4c5796171a7f`",
-  "release_url": "https://github.com/Softnet-Releases/App_Traffic/releases/download/v0.1.45-windows/AppTraffic-Setup-0.1.45-x64.exe",
+  "changelog": "Context: DNS exits and bridge connections branch green in CI\n\n\n\n---\nSHA-256 del instalador: `3e50ee4cbd7964745c80420293a9bfa58a7c1e6c871593ec6372490259fb5fb9`",
+  "release_url": "https://github.com/Softnet-Releases/App_Traffic/releases/download/v0.1.46-windows/AppTraffic-Setup-0.1.46-x64.exe",
   "all_releases_url": "https://github.com/Softnet-Releases/App_Traffic/releases",
-  "sha256": "5e07ead2089d73b29b58c3e1b1ca88f796f0798caacd4ca6c48d4c5796171a7f",
-  "size": 57523046,
-  "date": "2026-12-09",
+  "sha256": "3e50ee4cbd7964745c80420293a9bfa58a7c1e6c871593ec6372490259fb5fb9",
+  "size": 57533689,
+  "date": "2026-12-10",
   "required": false,
   "min_version": "0.0.0"
 }
