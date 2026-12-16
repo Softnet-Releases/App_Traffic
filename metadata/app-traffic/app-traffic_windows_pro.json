@@ -1,14 +1,14 @@
 {
-  "version": "0.1.54",
-  "build_code": "08c2e52",
-  "full_version": "v0.1.54",
+  "version": "0.1.57",
+  "build_code": "3bb408d",
+  "full_version": "v0.1.57",
   "platform": "windows-x64",
-  "changelog": "Merge fix/apk-conexion: phone engine trusts Android's CAs and tries every DNS\n\n\n\n---\nSHA-256 del instalador: `0bfebbe096ed1ec96f8245d09152cd35e95ff2a6d6c42bb1d15be1db1d85a6ac`",
-  "release_url": "https://github.com/Softnet-Releases/App_Traffic/releases/download/v0.1.54-windows/AppTraffic-Setup-0.1.54-x64.exe",
+  "changelog": "Versión 0.1.56 [skip ci]\n\n\n---\nSHA-256 del instalador: `4a041bb26768e1ef0bc91c13152652b9626c9e633c1e3426ea6caa454ab0a897`",
+  "release_url": "https://github.com/Softnet-Releases/App_Traffic/releases/download/v0.1.57-windows/AppTraffic-Setup-0.1.57-x64.exe",
   "all_releases_url": "https://github.com/Softnet-Releases/App_Traffic/releases",
-  "sha256": "0bfebbe096ed1ec96f8245d09152cd35e95ff2a6d6c42bb1d15be1db1d85a6ac",
-  "size": 57610578,
-  "date": "2026-12-12",
+  "sha256": "4a041bb26768e1ef0bc91c13152652b9626c9e633c1e3426ea6caa454ab0a897",
+  "size": 57606316,
+  "date": "2026-12-16",
   "required": false,
   "min_version": "0.0.0"
 }
