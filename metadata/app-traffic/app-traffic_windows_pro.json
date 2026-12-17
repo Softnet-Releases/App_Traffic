@@ -1,14 +1,14 @@
 {
-  "version": "0.1.57",
-  "build_code": "3bb408d",
-  "full_version": "v0.1.57",
+  "version": "0.1.59",
+  "build_code": "6f8381b",
+  "full_version": "v0.1.59",
   "platform": "windows-x64",
-  "changelog": "Versión 0.1.56 [skip ci]\n\n\n---\nSHA-256 del instalador: `4a041bb26768e1ef0bc91c13152652b9626c9e633c1e3426ea6caa454ab0a897`",
-  "release_url": "https://github.com/Softnet-Releases/App_Traffic/releases/download/v0.1.57-windows/AppTraffic-Setup-0.1.57-x64.exe",
+  "changelog": "Versión 0.1.58 [skip ci]\n\n\n---\nSHA-256 del instalador: `dfbaf6d96bad6a0ee3d0bbde2b05da938578012c250282c792b54bb62ecb2b41`",
+  "release_url": "https://github.com/Softnet-Releases/App_Traffic/releases/download/v0.1.59-windows/AppTraffic-Setup-0.1.59-x64.exe",
   "all_releases_url": "https://github.com/Softnet-Releases/App_Traffic/releases",
-  "sha256": "4a041bb26768e1ef0bc91c13152652b9626c9e633c1e3426ea6caa454ab0a897",
-  "size": 57606316,
-  "date": "2026-12-16",
+  "sha256": "dfbaf6d96bad6a0ee3d0bbde2b05da938578012c250282c792b54bb62ecb2b41",
+  "size": 57621207,
+  "date": "2026-12-17",
   "required": false,
   "min_version": "0.0.0"
 }
