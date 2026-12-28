@@ -1,14 +1,14 @@
 {
-  "version": "0.1.60",
-  "build_code": "7ff0e74",
-  "full_version": "v0.1.60",
+  "version": "0.1.61",
+  "build_code": "6057d01",
+  "full_version": "v0.1.61",
   "platform": "windows-x64",
-  "changelog": "Explain a no-answer VPN: the network may drop the port\n\nA tunnel whose server never answers tells, with the port, that the network's\nfirewall or a NAT rule missing on its router looks the same, and that another\nprogram may be connecting through a VPN that takes the whole computer.\n\n\n\n---\nSHA-256 del instalador: `dba6ebfb981511041f3df6b84adb6dfeebeea4f41602b54e226eac6f97044e40`",
-  "release_url": "https://github.com/Softnet-Releases/App_Traffic/releases/download/v0.1.60-windows/AppTraffic-Setup-0.1.60-x64.exe",
+  "changelog": "docs(context): CI 52345100742 green, waiting to publish [skip ci]\n\n\n\n---\nSHA-256 del instalador: `9326459c0e00fd1f9c0bfdda95c84212d0f0b247e01594a315e503a3d4581057`",
+  "release_url": "https://github.com/Softnet-Releases/App_Traffic/releases/download/v0.1.61-windows/AppTraffic-Setup-0.1.61-x64.exe",
   "all_releases_url": "https://github.com/Softnet-Releases/App_Traffic/releases",
-  "sha256": "dba6ebfb981511041f3df6b84adb6dfeebeea4f41602b54e226eac6f97044e40",
-  "size": 57594708,
-  "date": "2026-12-21",
+  "sha256": "9326459c0e00fd1f9c0bfdda95c84212d0f0b247e01594a315e503a3d4581057",
+  "size": 57633393,
+  "date": "2026-12-28",
   "required": false,
   "min_version": "0.0.0"
 }
