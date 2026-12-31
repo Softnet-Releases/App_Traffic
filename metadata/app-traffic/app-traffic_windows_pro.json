@@ -1,14 +1,14 @@
 {
-  "version": "0.1.62",
-  "build_code": "e639df4",
-  "full_version": "v0.1.62",
+  "version": "0.1.64",
+  "build_code": "560585e",
+  "full_version": "v0.1.64",
   "platform": "windows-x64",
-  "changelog": "Refresh the Windows interface and add a quick panel in the system tray\n\nNueva interfaz de App Traffic con navegación lateral, estado de protección y VPN, iconos por aplicación y editores emergentes de reglas. Un clic en la bandeja muestra el panel rápido. El doble clic abre la ventana principal.\n\n\n\n---\nSHA-256 del instalador: `e8f6887d2323faf241fcf0d72d2862592f63ae0e163571a6a29b9af5c5ce9c0b`",
-  "release_url": "https://github.com/Softnet-Releases/App_Traffic/releases/download/v0.1.62-windows/AppTraffic-Setup-0.1.62-x64.exe",
+  "changelog": "Reuse the verified bridge Go toolchain for the Windows VPN build\n\nApp Traffic muestra las velocidades de subida y bajada por separado. Puentes permite ver las conexiones de equipos sin IP virtual. Mis VPN resalta los perfiles activos. Red conserva los cambios pendientes y organiza las rutas por categorías. Hosts y Sitios web incluyen confirmación al activar o desactivar una entrada. Se recuperan los controles de la ventana.\n\n\n\n---\nSHA-256 del instalador: `189305772efaff95d27c10aa12e9750dacd3f279f13fc7b6992a19b07b2c09d4`",
+  "release_url": "https://github.com/Softnet-Releases/App_Traffic/releases/download/v0.1.64-windows/AppTraffic-Setup-0.1.64-x64.exe",
   "all_releases_url": "https://github.com/Softnet-Releases/App_Traffic/releases",
-  "sha256": "e8f6887d2323faf241fcf0d72d2862592f63ae0e163571a6a29b9af5c5ce9c0b",
-  "size": 57653705,
-  "date": "2026-12-29",
+  "sha256": "189305772efaff95d27c10aa12e9750dacd3f279f13fc7b6992a19b07b2c09d4",
+  "size": 57651168,
+  "date": "2026-12-31",
   "required": false,
   "min_version": "0.0.0"
 }
